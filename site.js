@@ -6,7 +6,7 @@ const roles = {
  transform:{label:'Digital transformation & process improvement',title:'Reduce manual work through technology.',copy:'Identify operational bottlenecks, coordinate technology implementation and develop tools and validation frameworks to improve execution accuracy.',metric:'75%',proofTitle:'Up to 75% reduction in turnaround',proof:'Implemented technology-led automation for manual operations.',tags:['Process automation','Operational efficiency','Technology implementation'],subject:'Digital Transformation opportunity'},
  analytics:{label:'E-commerce business & digital analytics',title:'Translate digital behavior into action.',copy:'Monitor digital performance, product discovery, conversion funnels and customer journeys. Build additional analytics expertise through advanced business analytics at IIM Ahmedabad.',metric:'+9%',proofTitle:'Session duration',proof:'Improved on-site discovery using Algolia.',tags:['SQL','GA4','Amplitude','Tableau','Power BI'],subject:'E-commerce Analytics opportunity'}
 };
-const tabs = Array.from(document.querySelectorAll('[role=tab]'));
+const tabs = Array.from(document.querySelectorAll('.role-selector [role=tab]'));
 function setRole(tab, focus=false){
   const role=roles[tab.dataset.role];
   if(!role) return;
