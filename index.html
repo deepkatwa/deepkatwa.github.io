@@ -4,16 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Deep Katwa — e-commerce operations, digital commerce and program delivery professional with experience at Tira, Nykaa and BMW.com. Exploring opportunities in the UAE.">
-<meta name="theme-color" content="#111d2e">
+<meta name="theme-color" content="#0b1120">
 <title>Deep Katwa — E-commerce & Digital Delivery</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="portfolio-v2.css">
 <script src="site.js" defer></script>
+<script src="motion.js" defer></script>
 <script src="analytics.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar">
+  <div class="scroll-progress" aria-hidden="true"></div>
   <a class="brand" href="#top" aria-label="Deep Katwa home"><span class="brand-mark">DK<span>.</span></span><span>Deep Katwa</span></a>
   <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">Menu <span></span></button>
   <nav id="nav" aria-label="Primary navigation"><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#expertise">Expertise</a><a href="#contact">Contact</a></nav>
@@ -21,23 +24,31 @@
 </header>
 <main id="main">
 <section class="hero" id="top">
+ <div class="hero-grid" aria-hidden="true"></div><div class="hero-orb orb-one" aria-hidden="true"></div><div class="hero-orb orb-two" aria-hidden="true"></div>
  <div class="hero-inner wrap">
   <div class="hero-copy">
    <div class="location"><span class="location-dot"></span> Mumbai, India · Targeting UAE opportunities</div>
-   <h1>Making digital commerce <em>work better.</em></h1>
+   <h1>Making digital<br class="desktop-break"> commerce <em>work better.</em></h1>
    <p class="lead">I'm <strong>Deep Katwa</strong>, a digital commerce and program delivery professional who connects business, technology and customer experience to make online retail more effective.</p>
    <div class="hero-actions"><a class="btn primary" href="#impact">Explore my impact</a><a class="btn secondary" href="https://www.linkedin.com/in/deep-katwa/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></div>
    <p class="hero-note">8+ years of experience · Prior Dubai experience · IIM Ahmedabad, pursuing Advanced Business Analytics</p>
   </div>
   <div class="hero-visual" aria-label="Selected professional impact metrics">
-    <div class="visual-head"><span>Selected impact</span><span class="visual-chip">Tira Beauty Online</span></div>
-    <div class="main-metric"><span class="metric-kicker">Operational turnaround</span><div class="big-metric"><span>75%</span><small>up to</small></div><p>Reduction in manual turnaround times through technology-led automation.</p>
-      <div class="bar-chart" aria-label="Illustrative relative turnaround comparison: baseline 100, after reduction 25">
-       <div><span>Before</span><div class="track"><i style="width:100%"></i></div></div>
-       <div><span>After</span><div class="track"><i class="good" style="width:25%"></i></div></div>
-      </div><small class="chart-note">Relative illustration of maximum reported reduction.</small>
+    <div class="visual-head"><span class="dashboard-title"><span class="dashboard-indicator"></span> Performance highlights</span><span class="visual-chip">Tira Beauty Online</span></div>
+    <div class="main-metric" id="metric-panel" role="tabpanel" aria-labelledby="metric-ops">
+      <div class="metric-top"><span class="metric-kicker" id="metric-title">Operational turnaround</span><span class="metric-label">Documented result</span></div>
+      <div class="metric-layout"><div><div class="big-metric"><span id="metric-value">75%</span><small id="metric-qualifier">up to</small></div><p id="metric-description">Reduction in manual turnaround times through technology-led automation.</p></div><div class="metric-ring" aria-hidden="true"><div class="ring-inner"><span>IMPACT</span><strong id="ring-value">−75%</strong></div></div></div>
+      <div class="bar-chart" id="metric-chart" aria-label="Illustrative relative turnaround comparison: baseline 100, after reduction 25">
+       <div><span>Before</span><div class="track"><i id="before-bar" style="width:100%"></i></div><span class="bar-value">100</span></div>
+       <div><span>After</span><div class="track"><i id="after-bar" class="good" style="width:25%"></i></div><span id="after-index" class="bar-value">25</span></div>
+      </div><small class="chart-note" id="chart-note">Illustrative index of maximum reported reduction (before = 100).</small>
     </div>
-    <div class="minor-metrics"><div><span class="metric-num">−12%</span><span>Funnel drop-off</span></div><div><span class="metric-num">+18%</span><span>Product-search CTR</span></div><div><span class="metric-num">+9%</span><span>Session duration</span></div></div>
+    <div class="metric-selector" role="tablist" aria-label="Explore performance highlights">
+      <button type="button" role="tab" aria-selected="true" aria-controls="metric-panel" id="metric-ops" data-metric="ops"><span>−75%</span><small>Turnaround</small></button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="metric-panel" id="metric-funnel" data-metric="funnel" tabindex="-1"><span>−12%</span><small>Funnel drop-off</small></button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="metric-panel" id="metric-search" data-metric="search" tabindex="-1"><span>+18%</span><small>Search CTR</small></button>
+      <button type="button" role="tab" aria-selected="false" aria-controls="metric-panel" id="metric-session" data-metric="session" tabindex="-1"><span>+9%</span><small>Session duration</small></button>
+    </div>
   </div>
  </div>
  <div class="brand-strip wrap"><span>Experience across</span><div class="wordmarks"><span class="tira">tira</span><span class="nykaa">NYKAA</span><span class="bmw">BMW.com</span><span class="dimexon">DIMEXON</span></div></div>
@@ -47,18 +58,18 @@
  <div class="impact-grid">
   <article class="impact-card impact-feature">
    <div class="card-meta"><span>Process automation</span><span>Tira · 2025–Present</span></div>
-   <div class="metric-display"><span class="down">↓</span>75<sup>%</sup><small>up to</small></div>
+   <div class="metric-display"><span class="down">↓</span><span data-count="75">75</span><sup>%</sup><small>up to</small></div>
    <h3>Faster operational execution</h3><p>Identified manual bottlenecks and implemented technology-led automation with operational tools and validation frameworks.</p>
    <div class="mini-flow"><span>Identify bottlenecks</span><span>Automate</span><span>Validate execution</span></div>
   </article>
   <article class="impact-card">
    <div class="card-meta"><span>Customer journey</span><span>Tira · 2023–25</span></div>
-   <div class="metric-display">12<sup>%</sup><span class="down">↓</span></div><h3>Less funnel drop-off</h3><p>Analyzed customer journey behavior and supported targeted UX improvements to reduce friction.</p>
+   <div class="metric-display"><span data-count="12">12</span><sup>%</sup><span class="down">↓</span></div><h3>Less funnel drop-off</h3><p>Analyzed customer journey behavior and supported targeted UX improvements to reduce friction.</p>
    <div class="skill-line">Funnel analytics · UX optimization</div>
   </article>
   <article class="impact-card">
    <div class="card-meta"><span>Product discovery</span><span>Tira · 2023–25</span></div>
-   <div class="metric-display">18<sup>%</sup><span class="up">↑</span></div><h3>Higher search CTR</h3><p>Optimized on-site discovery using Algolia, with an associated 9% increase in session duration.</p>
+   <div class="metric-display"><span data-count="18">18</span><sup>%</sup><span class="up">↑</span></div><h3>Higher search CTR</h3><p>Optimized on-site discovery using Algolia, with an associated 9% increase in session duration.</p>
    <div class="skill-line">Algolia · Search optimization</div>
   </article>
  </div>
